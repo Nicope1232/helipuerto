@@ -254,8 +254,7 @@ function armarMensajeWhatsApp() {
   });
   msg += `\n*Total: $${formatearPesos(totalMonto())} ARS*\n`;
 
-  msg += `\n*Pago:* transferencia al alias *${ALIAS}* o en la barra.\n`;
-  msg += `\nNota: el pedido se envía al presionar "Enviar" en WhatsApp.`;
+  msg += `\n*Pago:* transferencia al alias *${ALIAS}* o en la barra.`;
 
   return msg;
 }
