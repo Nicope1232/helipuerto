@@ -11,11 +11,11 @@ const PRODUCTOS = [
 
   // ---------- Combos ----------
   { id: "combo-branca", nombre: "Branca + 1 Coca", descripcion: "", precio: 55000, categoria: "Combos", imagen: "combo-branca.png" },
-  { id: "combo-sky-jugo", nombre: "Sky + 1 jugo", descripcion: "", precio: 40000, categoria: "Combos", imagen: "combo-sky-jugo.png" },
-  { id: "combo-sky-speed", nombre: "Sky + 5 Speed", descripcion: "", precio: 50000, categoria: "Combos", imagen: "combo-sky-speed.png" },
+  { id: "combo-sky-jugo", nombre: "Skyy + 1 jugo", descripcion: "", precio: 40000, categoria: "Combos", imagen: "combo-sky-jugo.png" },
+  { id: "combo-sky-speed", nombre: "Skyy + 5 Speed", descripcion: "", precio: 50000, categoria: "Combos", imagen: "combo-sky-speed.png" },
   { id: "combo-gin", nombre: "Gin + tónica", descripcion: "", precio: 40000, categoria: "Combos", imagen: "combo-gin.png" },
   { id: "combo-absolut", nombre: "Absolut + 5 Speed", descripcion: "", precio: 70000, categoria: "Combos", imagen: "combo-absolut.png" },
-  { id: "combo-jagger", nombre: "Jagger + 5 Red Bull", descripcion: "", precio: 75000, categoria: "Combos", imagen: "combo-jagger.png" },
+  { id: "combo-jagger", nombre: "Jäger + 5 Red Bull", descripcion: "", precio: 75000, categoria: "Combos", imagen: "combo-jagger.png" },
   { id: "combo-red-label", nombre: "Red Label + 5 Red Bull", descripcion: "", precio: 75000, categoria: "Combos", imagen: "combo-red-label.png" },
   
 
