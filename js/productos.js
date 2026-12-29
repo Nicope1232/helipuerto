@@ -14,13 +14,13 @@ const PRODUCTOS = [
   { id: "combo-sky-jugo", nombre: "Sky + 1 jugo", descripcion: "", precio: 40000, categoria: "Combos", imagen: "combo-sky-jugo.png" },
   { id: "combo-sky-speed", nombre: "Sky + 5 Speed", descripcion: "", precio: 50000, categoria: "Combos", imagen: "combo-sky-speed.png" },
   { id: "combo-gin", nombre: "Gin + tónica", descripcion: "", precio: 40000, categoria: "Combos", imagen: "combo-gin.png" },
-  { id: "combo-absolut", nombre: "Absolut + 5 Speed", descripcion: "", precio: 65000, categoria: "Combos", imagen: "combo-absolut.png" },
-  { id: "combo-jagger", nombre: "Jagger + 5 Speed", descripcion: "", precio: 65000, categoria: "Combos", imagen: "combo-jagger.png" },
-  { id: "combo-red-label", nombre: "Red Label + 5 Speed", descripcion: "", precio: 65000, categoria: "Combos", imagen: "combo-red-label.png" },
+  { id: "combo-absolut", nombre: "Absolut + 5 Speed", descripcion: "", precio: 70000, categoria: "Combos", imagen: "combo-absolut.png" },
+  { id: "combo-jagger", nombre: "Jagger + 5 Speed", descripcion: "", precio: 75000, categoria: "Combos", imagen: "combo-jagger.png" },
+  { id: "combo-red-label", nombre: "Red Label + 5 Speed", descripcion: "", precio: 75000, categoria: "Combos", imagen: "combo-red-label.png" },
   
 
   // ---------- Champagne & Espumantes ----------
-  { id: "baron-b", nombre: "Barón B", descripcion: "", precio: 65000, categoria: "Champagne & Espumantes", imagen: "baron-b.png" },
+  { id: "baron-b", nombre: "Barón B", descripcion: "", precio: 70000, categoria: "Champagne & Espumantes", imagen: "baron-b.png" },
   { id: "chandon", nombre: "Chandon", descripcion: "", precio: 35000, categoria: "Champagne & Espumantes", imagen: "chandon.png" },
   { id: "mumm-navarro", nombre: "Mumm / Navarro", descripcion: "", precio: 24000, categoria: "Champagne & Espumantes", imagen: "mumm-navarro.png" },
   { id: "novecento", nombre: "Novecento", descripcion: "", precio: 15000, categoria: "Champagne & Espumantes", imagen: "novecento.png" },
